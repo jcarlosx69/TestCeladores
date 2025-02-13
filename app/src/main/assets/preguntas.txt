@@ -558,8 +558,7 @@ La respuesta correcta es: A
 80. Uno de los criterios de realización del traslado del material y los equipos sanitarios y no sanitarios es el siguiente:
 A) El medio utilizado para el transporte no requiere identificación.
 B) La lencería se traslada en cajas destinadas a tal fin para depositarlas en el lugar correspondiente.
-C) El medio utilizado para el transporte se identifica, en función del material sanitario y no sanitario a trasladar,
-para asegurar su desplazamiento con seguridad, atendiendo a la normativa de riesgos laborales.
+C) El medio utilizado para el transporte se identifica, en función del material sanitario y no sanitario a trasladar, para asegurar su desplazamiento con seguridad, atendiendo a la normativa de riesgos laborales.
 D) La atención al público se proporciona demostrando habilidades de comunicación.
 La respuesta correcta es: C
 
@@ -584,15 +583,14 @@ C) No dejarle que manifieste su tristeza ni su llanto.
 D) Evitar que el paciente hable sobre su enfermedad.
 La respuesta correcta es: B
 
-84. ¿Cómo se denomina al período de tiempo que transcurre desde que un paciente va a ser intervenido, se preparala intervención, se realiza y hasta que es dado de alta del hospital?
+84. ¿Cómo se denomina al período de tiempo que transcurre desde que un paciente va a ser intervenido, se prepara la intervención, se realiza y hasta que es dado de alta del hospital?
 A) Preoperatorio.
 B) Postoperatorio.
 C) Perioperatorio.
 D) Transoperatorio.
 La respuesta correcta es: C
 
-85. Una intervención quirúrgica puede cumplir varias funciones según el objetivo que se persigue con su realización.
-Indica la opción CORRECTA:
+85. Una intervención quirúrgica puede cumplir varias funciones según el objetivo que se persigue con su realización. Indica la opción CORRECTA:
 A) Curativa o estética.
 B) Reparadora o reconstructiva.
 C) Todas son correctas.
@@ -684,8 +682,7 @@ C) El material debe almacenarse caliente.
 D) Las condiciones climáticas ideales son: ventilación (6 renovaciones por hora), temperatura (15ºC - 25ºC) y humedad (40% - 60%).
 La respuesta correcta es: C
 
-98. Un material esterilizado que se encuentre envasado en contenedor (con protección del filtro) tiene un periodo de
-caducidad de:
+98. Un material esterilizado que se encuentre envasado en contenedor (con protección del filtro) tiene un periodo de caducidad de:
 A) Doce meses.
 B) Seis meses.
 C) Máximo tres meses.
@@ -713,8 +710,7 @@ C) Retirar los guantes después del contacto con el paciente y desecharlo.
 D) No es necesario realizar higiene de manos al cambiar de guantes.
 La respuesta correcta es: D
 
-102. En la UCI, ¿cómo se denominan las unidades especializadas identificadas según patologías que presentan los
-pacientes?
+102. En la UCI, ¿cómo se denominan las unidades especializadas identificadas según patologías que presentan los pacientes?
 A) Cubículos.
 B) Box o boxes.
 C) Zonas de vigilancia intensiva.
@@ -805,8 +801,7 @@ C) Le pedirá a la enfermera que antes le vacíe el globo vesical.
 D) Hará lo que le indica la enfermera ya que el trabajo en equipo es fundamental.
 La respuesta correcta es: B
 
-115. Cuando hablamos del conjunto de operaciones encaminadas a investigar lesiones capaces de producir muerte,
-nos referimos a:
+115. Cuando hablamos del conjunto de operaciones encaminadas a investigar lesiones capaces de producir muerte, nos referimos a:
 A) Técnica de Virchow.
 B) Técnica de Chon.
 C) Técnica de Letulle.
@@ -939,8 +934,7 @@ C) Toda instalación, edificio, grupo de edificios u otros locales e instalacion
 D) Todas son incorrectas.
 La respuesta correcta es: C
 
-134. La utilización de animales en los procedimientos solo podrá tener lugar cuando persiga alguno de estos fines,
-indica la opción INCORRECTA:
+134. La utilización de animales en los procedimientos solo podrá tener lugar cuando persiga alguno de estos fines, indica la opción INCORRECTA:
 A) Investigación traslacional o aplicada.
 B) Investigación fundamental.
 C) La investigación dirigida a la eliminación de especies.
@@ -1178,16 +1172,14 @@ C) Hoja operatoria.
 D) Impreso de citación.
 La respuesta correcta es: D
 
-168. "El conjunto de documentos que contiene los datos, valoraciones e informaciones de cualquier índole sobre la
-situación y la evolución clínica de un paciente a lo largo del proceso asistencial", es lo que se conoce como:
+168. "El conjunto de documentos que contiene los datos, valoraciones e informaciones de cualquier índole sobre la situación y la evolución clínica de un paciente a lo largo del proceso asistencial", es lo que se conoce como:
 A) Documentación clínica.
 B) Historia clínica.
 C) Información clínica.
 D) Informe de alta médica.
 Respuesta Correcta: B
 
-169. Cuando la información sanitaria generada se documenta después de la atención recibida en atención primaria,
-especializada o socio-sanitaria, hablamos de:
+169. Cuando la información sanitaria generada se documenta después de la atención recibida en atención primaria, especializada o socio-sanitaria, hablamos de:
 A) Documentación clínica.
 B) Documentación sanitaria.
 C) Historias clínicas.
@@ -1313,8 +1305,7 @@ C) Graficas de constantes vitales.
 D) Todas las respuestas anteriores son correctas.
 La respuesta correcta es: D
 
-187. Los documentos administrativos para la gestión, organización y coordinación de recursos del centro sanitario,
-forman parte de:
+187. Los documentos administrativos para la gestión, organización y coordinación de recursos del centro sanitario, forman parte de:
 A) Documentación clínica.
 B) Documentación no clínica.
 C) Documentación no sanitaria.
@@ -1638,8 +1629,7 @@ D) Conato.
 La respuesta correcta es: D
 
 233. Para la aplicación de las normas de precauciones de aislamiento hay que tener en cuenta:
-A) Sólo las precauciones específicas en función del mecanismo de transmisión del agente infeccioso:
-respiratorias, por gotas y por contacto.
+A) Sólo las precauciones específicas en función del mecanismo de transmisión del agente infeccioso: respiratorias, por gotas y por contacto.
 B) Sólo las precauciones estándar.
 C) Precauciones estándar y precauciones específicas.
 D) Los aislamientos para enfermedades infecciosas.
@@ -1708,8 +1698,7 @@ C) Higiene de manos
 D) Todas las respuestas anteriores son correctas
 La respuesta correcta es: D
 
-243. En relación a las precauciones a adoptar para prevenir la transmisión por vía aérea de enfermedades infecciosas,
-señale cuál de ellas es incorrecta:
+243. En relación a las precauciones a adoptar para prevenir la transmisión por vía aérea de enfermedades infecciosas, señale cuál de ellas es incorrecta:
 A) La puerta de la habitación permanecerá cerrada
 B) Se podrá compartir habitación si los pacientes tienen igual diagnóstico, agente patógeno y genotipo
 C) Habitación individual con presión positiva
@@ -1879,11 +1868,9 @@ La respuesta correcta es: C
 
 267. De las siguientes funciones de celadores de urgencias, ¿cuál es la respuesta INCORRECTA?
 A) En los periodos de descanso legalmente establecidos y se abandone transitoriamente el servicio, no es necesario que se lo comunique a su compañero
-B) Deberán comunicar al responsable (supervisor/a) las averías en las sillas de ruedas, porta-sueros, camillas,
-etc.
+B) Deberán comunicar al responsable (supervisor/a) las averías en las sillas de ruedas, porta-sueros, camillas, etc.
 C) Deberán dar cuenta a sus inmediatos superiores de los desperfectos o anomalías que encuentren en la limpieza y conservación del edificio y del material
-D) Los celadores serán responsables del manejo y custodia de las sillas de ruedas, porta-sueros, camillas, etc.
-Igualmente serán responsables de su localización
+D) Los celadores serán responsables del manejo y custodia de las sillas de ruedas, porta-sueros, camillas, etc. Igualmente serán responsables de su localización
 La respuesta correcta es: A
 
 268. En el servicio de urgencias, ante la llegada de un paciente crítico y una vez estabilizado éste, el celador debe:
@@ -1965,8 +1952,7 @@ La respuesta correcta es: D
 
 279. El transporte sanitario:
 A) Es el que se realiza para el desplazamiento de personas enfermas, accidentadas o por otra razón sanitaria
-B) Es el que se realiza en vehículos no dispuestos para el desplazamiento de personas enfermas,
-accidentadas o por otra razón sanitaria, siendo una prestación complementaria del Sistema Nacional de Salud
+B) Es el que se realiza en vehículos no dispuestos para el desplazamiento de personas enfermas, accidentadas o por otra razón sanitaria, siendo una prestación complementaria del Sistema Nacional de Salud
 C) Es el que se realiza en vehículos especialmente acondicionados para el desplazamiento de personas enfermas, accidentadas o por otra razón sanitaria
 D) Las respuestas A y C son correctas
 La respuesta correcta es: D
