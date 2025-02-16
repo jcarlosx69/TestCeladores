@@ -286,13 +286,10 @@ D) Las funciones recogidas en el estatuto de personal sanitario.
 La respuesta correcta es: C
 
 42. Los celadores en el ejercicio de sus funciones:
-A) Se abstendrán de hacer comentarios con los familiares y visitantes de los enfermos sobre diagnósticos,
-exploraciones y tratamientos que se estén realizando a los mismos y, mucho menos, informar sobre los pronósticos de su enfermedad, debiendo siempre orientar las consultas hacia la supervisora encargado de la asistencia del enfermo.
+A) Se abstendrán de hacer comentarios con los familiares y visitantes de los enfermos sobre diagnósticos, exploraciones y tratamientos que se estén realizando a los mismos y, mucho menos, informar sobre los pronósticos de su enfermedad, debiendo siempre orientar las consultas hacia la supervisora encargado de la asistencia del enfermo.
 B) Podrán hacer comentarios con los familiares y visitantes de los enfermos sobre diagnósticos, exploraciones y tratamientos que se estén realizando a los mismos, así como informar sobre los pronósticos de enfermedad, debiendo siempre previamente consultarlo con el enfermo.
-C) Se abstendrán de hacer comentarios con los familiares y visitantes de los enfermos sobre diagnósticos,
-exploraciones y tratamientos que se estén realizando a los mismos y, mucho menos, informar sobre los pronósticos de su enfermedad, debiendo siempre orientar las consultas hacia el médico encargado de la asistencia del enfermo.
-D) Podrán intercambiar comentarios con los familiares y visitantes de los enfermos sobre diagnósticos,
-exploraciones y tratamientos que se estén realizando a los mismos, debiendo siempre orientar las consultas hacia la supervisora encargada de la asistencia del enfermo.
+C) Se abstendrán de hacer comentarios con los familiares y visitantes de los enfermos sobre diagnósticos, exploraciones y tratamientos que se estén realizando a los mismos y, mucho menos, informar sobre los pronósticos de su enfermedad, debiendo siempre orientar las consultas hacia el médico encargado de la asistencia del enfermo.
+D) Podrán intercambiar comentarios con los familiares y visitantes de los enfermos sobre diagnósticos, exploraciones y tratamientos que se estén realizando a los mismos, debiendo siempre orientar las consulta hacia la supervisora encargada de la asistencia del enfermo.
 La respuesta correcta es: C
 
 43. En relación con la orientación e información a los pacientes y familiares, cuál de las siguientes funciones corresponde al celador:

@@ -21,7 +21,7 @@ fun HomeScreen(onStartTest: (startIndex: Int) -> Unit, onReview: () -> Unit) {
     val context = LocalContext.current
     val savedProgress = PreferencesUtil.getProgress(context)
     // Definimos el enlace directo a PayPal.me
-    val donationUrl = "https://www.paypal.me/Jucarlos"
+    val donationUrl = "https://paypal.me/Jucarlos?country.x=ES&locale.x=es_ES"
     Column(
         modifier = Modifier.fillMaxSize().padding(16.dp),
         verticalArrangement = Arrangement.SpaceBetween,
