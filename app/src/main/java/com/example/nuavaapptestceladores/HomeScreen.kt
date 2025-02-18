@@ -106,7 +106,7 @@ fun HomeScreen(
                 Text("Salir", textAlign = TextAlign.Center)
             }
         }
-        // Parte inferior: Enlace de donación, enlace de contacto y nombre
+        // Parte inferior: Enlace de donación, enlace de contacto y nombre.
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 text = "Si te ha gustado la aplicación, apoya su desarrollo con un pequeño donativo.",
