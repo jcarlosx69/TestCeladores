@@ -6,12 +6,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
-import androidx.compose.material3.AlertDialog
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -20,6 +16,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.nuavaapptestceladores.PreferencesUtil
+import com.example.nuavaapptestceladores.SelectStartButton
 
 @Composable
 fun HomeScreen(
@@ -40,7 +38,7 @@ fun HomeScreen(
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Spacer(modifier = Modifier.height(64.dp))
             Text(
-                text = "Bienvenido al Test Auxiliar de Enfermería",
+                text = "Bienvenido al Test para Celadores",
                 fontSize = 24.sp,
                 textAlign = TextAlign.Center
             )
@@ -64,7 +62,7 @@ fun HomeScreen(
                             PreferencesUtil.clearProgress(context)
                             onStartTest(0)
                         },
-                        colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFFFEB3B))
+                        colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF757575))
                     ) {
                         Text("Iniciar Nuevo")
                     }
@@ -100,11 +98,6 @@ fun HomeScreen(
                 }
             }
             Spacer(modifier = Modifier.height(16.dp))
-            // Botón adicional para "Seleccionar desde..."
-            SelectStartButton { selectedIndex ->
-                onStartTest(selectedIndex)
-            }
-            Spacer(modifier = Modifier.height(16.dp))
             Button(
                 onClick = { activity.finishAffinity() },
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFF44336)),
@@ -112,18 +105,28 @@ fun HomeScreen(
             ) {
                 Text("Salir", textAlign = TextAlign.Center)
             }
-
         }
-        // Parte inferior: Nombre y Email de contacto
+        // Parte inferior: Enlace de donación, enlace de contacto y nombre
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
-                text = "Juan Carlos Gómez",
+                text = "Si te ha gustado la aplicación, apoya su desarrollo con un pequeño donativo.",
                 fontSize = 14.sp,
-                modifier = Modifier.padding(bottom = 2.dp),
+                color = Color.Blue,
+                modifier = Modifier.clickable {
+                    val donationUrl = "https://www.paypal.com/paypalme/Jucarlos"
+                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse(donationUrl))
+                    context.startActivity(intent)
+                },
                 textAlign = TextAlign.Center
             )
             Text(
-                text = "AppsCarlos@proton.me",
+                text = "Juan Carlos Gómez",
+                fontSize = 14.sp,
+                modifier = Modifier.padding(top = 2.dp, bottom = 8.dp),
+                textAlign = TextAlign.Center
+            )
+            Text(
+                text = "Contacto",
                 fontSize = 14.sp,
                 color = Color.Blue,
                 modifier = Modifier
@@ -131,9 +134,10 @@ fun HomeScreen(
                         val emailIntent = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:AppsCarlos@proton.me"))
                         context.startActivity(emailIntent)
                     }
-                    .padding(bottom = 8.dp),
+                    .padding(top = 4.dp),
                 textAlign = TextAlign.Center
             )
+
         }
     }
 }

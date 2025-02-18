@@ -10,6 +10,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.text.style.TextAlign
+import com.example.nuavaapptestceladores.TestViewModel
 
 @Composable
 fun TestScreen(testViewModel: TestViewModel, onExit: () -> Unit) {

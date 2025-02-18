@@ -8,8 +8,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import com.example.nuavaapptestceladores.LocalActivity
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.nuavaapptestceladores.TestScreen
+import com.example.nuavaapptestceladores.TestViewModel
 
 enum class Screen {
     Home, Test, Random, Review, Summary, Exit
@@ -37,7 +38,9 @@ fun TestApp(testViewModel: TestViewModel = viewModel()) {
                     onRandomMode = { currentScreen.value = Screen.Random }
                 )
                 Screen.Test -> TestScreen(testViewModel, onExit = { currentScreen.value = Screen.Summary })
-                Screen.Random -> RandomTestScreen(testViewModel, onExit = { currentScreen.value = Screen.Home })
+                Screen.Random -> RandomTestScreen(testViewModel, onExit = { currentScreen.value =
+                    Screen.Home
+                })
                 Screen.Review -> ReviewScreen(
                     testViewModel = testViewModel,
                     onFinish = { currentScreen.value = Screen.Home },
